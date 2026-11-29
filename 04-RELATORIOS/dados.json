@@ -38,17 +38,35 @@
     },
     {
       "data": "2026-11-28",
-      "investido": 0.32,
-      "conversas": 1,
-      "alcance": 17,
-      "impressoes": 20,
-      "cliques": 1,
-      "engajamentos": 6,
+      "investido": 14.29,
+      "conversas": 14,
+      "alcance": 1061,
+      "impressoes": 1294,
+      "cliques": 18,
+      "engajamentos": 236,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 0.32,
-          "conversas": 1,
-          "alcance": 17
+          "investido": 14.29,
+          "conversas": 14,
+          "alcance": 1061
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-11-29",
+      "investido": 0.38,
+      "conversas": 0,
+      "alcance": 18,
+      "impressoes": 19,
+      "cliques": 0,
+      "engajamentos": 4,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 0.38,
+          "conversas": 0,
+          "alcance": 18
         }
       },
       "vendas": null,
@@ -59,11 +77,11 @@
     {
       "id": "120252127047560749",
       "nome": "[REI] Barreiras — Conversas WhatsApp",
-      "investido": 22.49,
-      "conversas": 22,
-      "alcance": 1368,
-      "impressoes": 1843,
-      "cliques": 30,
+      "investido": 36.84,
+      "conversas": 35,
+      "alcance": 2118,
+      "impressoes": 3136,
+      "cliques": 47,
       "status": "ACTIVE"
     }
   ],
@@ -72,60 +90,61 @@
       "id": "120252127050750749",
       "nome": "[REI] Vídeo Crediário 18x — legendado",
       "grupo": "A",
-      "investido": 22.49,
-      "conversas": 22,
-      "alcance": 1368,
-      "impressoes": 1844,
-      "cliques": 30,
+      "investido": 36.84,
+      "conversas": 35,
+      "alcance": 2118,
+      "impressoes": 3136,
+      "cliques": 47,
       "status": "ACTIVE"
     }
   ],
-  "leitura": "<strong>A campanha já soma 22 conversas no WhatsApp desde a estreia.</strong> Entre 26/11 e hoje, foram investidos R$ 22,49, com custo médio de R$ 1,02 por conversa — um resultado muito bom. Ontem (27/11) o investimento foi de R$ 9,40 e gerou 13 conversas, mantendo o grupo A | Barreiras ativo e sem problemas técnicos. Próximo passo: manter o anúncio no ar e seguir acompanhando o ritmo nos próximos dias.",
+  "leitura": "<strong>A campanha segue com ótimo retorno: já são 35 conversas no WhatsApp desde a estreia em 26/11.</strong> No total foram investidos R$ 36,84, com custo médio de R$ 1,05 por conversa. Ontem (28/11) o investimento foi de R$ 14,29 e gerou 14 conversas, a R$ 1,02 cada — o melhor dia até agora. Próximo passo: manter o anúncio no ar do jeito que está e seguir acompanhando o ritmo nos próximos dias.",
   "alcance_unico": {
-    "ate": "2026-11-28",
+    "ate": "2026-11-29",
     "7": {
-      "alcance": 1368,
-      "impressoes": 1843,
+      "alcance": 2118,
+      "impressoes": 3136,
       "grupos": {
-        "A | Barreiras": 1368
+        "A | Barreiras": 2118
       }
     },
     "14": {
-      "alcance": 1368,
-      "impressoes": 1843,
+      "alcance": 2118,
+      "impressoes": 3136,
       "grupos": {
-        "A | Barreiras": 1368
+        "A | Barreiras": 2118
       }
     },
     "30": {
-      "alcance": 1368,
-      "impressoes": 1843,
+      "alcance": 2118,
+      "impressoes": 3136,
       "grupos": {
-        "A | Barreiras": 1368
+        "A | Barreiras": 2118
       }
     },
     "mes": {
-      "alcance": 1368,
-      "impressoes": 1843,
+      "alcance": 2118,
+      "impressoes": 3136,
       "grupos": {
-        "A | Barreiras": 1368
+        "A | Barreiras": 2118
       }
     },
     "tudo": {
-      "alcance": 1368,
-      "impressoes": 1843,
+      "alcance": 2118,
+      "impressoes": 3136,
       "grupos": {
-        "A | Barreiras": 1368
+        "A | Barreiras": 2118
       }
     }
   },
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-11-28T07:12:00-03:00",
+  "atualizado_em": "2026-11-29T07:10:00-03:00",
   "atualizacoes": [
     "2026-11-26T11:40:00-03:00",
     "2026-11-27T07:15:00-03:00",
-    "2026-11-28T07:12:00-03:00"
+    "2026-11-28T07:12:00-03:00",
+    "2026-11-29T07:10:00-03:00"
   ]
 }
