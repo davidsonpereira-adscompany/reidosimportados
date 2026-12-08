@@ -200,17 +200,35 @@
     },
     {
       "data": "2026-12-07",
-      "investido": 0.66,
-      "conversas": 0,
-      "alcance": 76,
-      "impressoes": 90,
-      "cliques": 0,
-      "engajamentos": 9,
+      "investido": 21.04,
+      "conversas": 8,
+      "alcance": 1601,
+      "impressoes": 2076,
+      "cliques": 15,
+      "engajamentos": 336,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 0.66,
+          "investido": 21.04,
+          "conversas": 8,
+          "alcance": 1601
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-08",
+      "investido": 1.92,
+      "conversas": 0,
+      "alcance": 132,
+      "impressoes": 158,
+      "cliques": 0,
+      "engajamentos": 25,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 1.92,
           "conversas": 0,
-          "alcance": 76
+          "alcance": 132
         }
       },
       "vendas": null,
@@ -221,11 +239,11 @@
     {
       "id": "120252127047560749",
       "nome": "[REI] Barreiras — Conversas WhatsApp",
-      "investido": 150.12,
-      "conversas": 110,
-      "alcance": 6252,
-      "impressoes": 14407,
-      "cliques": 159,
+      "investido": 172.42,
+      "conversas": 118,
+      "alcance": 6716,
+      "impressoes": 16551,
+      "cliques": 174,
       "status": "ACTIVE"
     }
   ],
@@ -234,57 +252,57 @@
       "id": "120252127050750749",
       "nome": "[REI] Vídeo Crediário 18x — legendado",
       "grupo": "A",
-      "investido": 150.12,
-      "conversas": 110,
-      "alcance": 6252,
-      "impressoes": 14407,
-      "cliques": 159,
+      "investido": 172.42,
+      "conversas": 118,
+      "alcance": 6716,
+      "impressoes": 16551,
+      "cliques": 174,
       "status": "ACTIVE"
     }
   ],
-  "leitura": "<strong>A campanha continua gerando conversas boas no WhatsApp.</strong> Desde 26/11 já foram investidos R$ 150,12 e geradas 110 conversas, um custo médio de R$ 1,36 por conversa; ontem foram R$ 8,46 investidos e 4 conversas (R$ 2,12 por conversa). Vamos manter o grupo A | Barreiras ativo e seguir acompanhando o ritmo nos próximos dias.",
+  "leitura": "<strong>O ritmo de conversas no WhatsApp continua forte.</strong> Desde 26/11 já foram investidos R$ 172,42 e geradas 118 conversas, um custo médio de R$ 1,46 por conversa; ontem foram R$ 21,04 investidos e 8 conversas (R$ 2,63 por conversa). Vamos manter o grupo A | Barreiras ativo e seguir acompanhando o ritmo nos próximos dias.",
   "alcance_unico": {
-    "ate": "2026-12-07",
+    "ate": "2026-12-08",
     "7": {
-      "alcance": 4748,
-      "impressoes": 9120,
+      "alcance": 4611,
+      "impressoes": 8951,
       "grupos": {
-        "A | Barreiras": 4748
+        "A | Barreiras": 4611
       }
     },
     "14": {
-      "alcance": 6252,
-      "impressoes": 14407,
+      "alcance": 6716,
+      "impressoes": 16551,
       "grupos": {
-        "A | Barreiras": 6252
+        "A | Barreiras": 6716
       }
     },
     "30": {
-      "alcance": 6252,
-      "impressoes": 14407,
+      "alcance": 6716,
+      "impressoes": 16551,
       "grupos": {
-        "A | Barreiras": 6252
+        "A | Barreiras": 6716
       }
     },
     "mes": {
-      "alcance": 4748,
-      "impressoes": 9120,
+      "alcance": 5370,
+      "impressoes": 11264,
       "grupos": {
-        "A | Barreiras": 4748
+        "A | Barreiras": 5370
       }
     },
     "tudo": {
-      "alcance": 6252,
-      "impressoes": 14407,
+      "alcance": 6716,
+      "impressoes": 16551,
       "grupos": {
-        "A | Barreiras": 6252
+        "A | Barreiras": 6716
       }
     }
   },
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-07T07:10:00-03:00",
+  "atualizado_em": "2026-12-08T07:10:00-03:00",
   "atualizacoes": [
     "2026-11-26T11:40:00-03:00",
     "2026-11-27T07:15:00-03:00",
@@ -297,6 +315,7 @@
     "2026-12-04T07:10:00-03:00",
     "2026-12-05T07:15:00-03:00",
     "2026-12-06T07:10:02-03:00",
-    "2026-12-07T07:10:00-03:00"
+    "2026-12-07T07:10:00-03:00",
+    "2026-12-08T07:10:00-03:00"
   ]
 }
