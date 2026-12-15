@@ -326,17 +326,35 @@
     },
     {
       "data": "2026-12-14",
-      "investido": 0.08,
-      "conversas": 1,
-      "alcance": 2,
-      "impressoes": 3,
-      "cliques": 1,
-      "engajamentos": 3,
+      "investido": 22.12,
+      "conversas": 5,
+      "alcance": 1349,
+      "impressoes": 1768,
+      "cliques": 11,
+      "engajamentos": 328,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 0.08,
+          "investido": 22.12,
+          "conversas": 5,
+          "alcance": 1349
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-15",
+      "investido": 6.66,
+      "conversas": 1,
+      "alcance": 438,
+      "impressoes": 500,
+      "cliques": 4,
+      "engajamentos": 92,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 6.66,
           "conversas": 1,
-          "alcance": 2
+          "alcance": 438
         }
       },
       "vendas": null,
@@ -347,11 +365,10 @@
     {
       "id": "120252127047560749",
       "nome": "[REI] Barreiras — Conversas WhatsApp",
-      "investido": 254.81,
-      "conversas": 163,
-      "alcance": 8277,
-      "impressoes": 23261,
-      "cliques": 238,
+      "investido": 283.51,
+      "conversas": 168,
+      "alcance": 8794,
+      "impressoes": 25526,
       "status": "ACTIVE"
     }
   ],
@@ -360,57 +377,56 @@
       "id": "120252127050750749",
       "nome": "[REI] Vídeo Crediário 18x — legendado",
       "grupo": "A",
-      "investido": 254.81,
-      "conversas": 163,
-      "alcance": 8277,
-      "impressoes": 23261,
-      "cliques": 238,
+      "investido": 283.51,
+      "conversas": 168,
+      "alcance": 8794,
+      "impressoes": 25526,
       "status": "ACTIVE"
     }
   ],
-  "leitura": "<strong>A campanha continua trazendo gente pra conversar no WhatsApp.</strong> Desde o início, em 26/11, já foram investidos R$ 254,81 e geradas 163 conversas, um custo de R$ 1,56 por conversa. Ontem (13/12) o grupo Barreiras investiu R$ 9,28 e trouxe 6 conversas, custo de R$ 1,55 — dentro do esperado. Próximo passo: manter o grupo ativo como está e seguir acompanhando de perto nos próximos dias.",
+  "leitura": "<strong>A campanha segue ativa e trazendo conversas no WhatsApp todos os dias.</strong> Desde o início em 26/11 já foram investidos R$ 283,51 e geradas 168 conversas, a um custo médio de R$ 1,69 por conversa. Ontem (14/12) foram R$ 22,12 investidos e 5 novas conversas. Próximo passo: manter o grupo atual rodando e acompanhar de perto o custo por conversa nos próximos dias.",
   "alcance_unico": {
-    "ate": "2026-12-14",
+    "ate": "2026-12-15",
     "7": {
-      "alcance": 3700,
-      "impressoes": 6868,
+      "alcance": 4201,
+      "impressoes": 7855,
       "grupos": {
-        "A | Barreiras": 3700
+        "A | Barreiras": 4201
       }
     },
     "14": {
-      "alcance": 7268,
-      "impressoes": 17974,
+      "alcance": 7242,
+      "impressoes": 17926,
       "grupos": {
-        "A | Barreiras": 7268
+        "A | Barreiras": 7242
       }
     },
     "30": {
-      "alcance": 8277,
-      "impressoes": 23261,
+      "alcance": 8794,
+      "impressoes": 25526,
       "grupos": {
-        "A | Barreiras": 8277
+        "A | Barreiras": 8794
       }
     },
     "mes": {
-      "alcance": 7268,
-      "impressoes": 17974,
+      "alcance": 7847,
+      "impressoes": 20239,
       "grupos": {
-        "A | Barreiras": 7268
+        "A | Barreiras": 7847
       }
     },
     "tudo": {
-      "alcance": 8277,
-      "impressoes": 23261,
+      "alcance": 8794,
+      "impressoes": 25526,
       "grupos": {
-        "A | Barreiras": 8277
+        "A | Barreiras": 8794
       }
     }
   },
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-14T07:09:00-03:00",
+  "atualizado_em": "2026-12-15T07:09:54-03:00",
   "atualizacoes": [
     "2026-11-26T11:40:00-03:00",
     "2026-11-27T07:15:00-03:00",
@@ -430,6 +446,7 @@
     "2026-12-11T07:10:00-03:00",
     "2026-12-12T07:15:00-03:00",
     "2026-12-13T07:10:28-03:00",
-    "2026-12-14T07:09:00-03:00"
+    "2026-12-14T07:09:00-03:00",
+    "2026-12-15T07:09:54-03:00"
   ]
 }
