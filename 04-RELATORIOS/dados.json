@@ -382,15 +382,15 @@
       "data": "2026-12-17",
       "investido": 13.13,
       "conversas": 12,
-      "alcance": 1053,
-      "impressoes": 1328,
+      "alcance": 1056,
+      "impressoes": 1330,
       "cliques": 18,
       "engajamentos": 257,
       "campanhas": {
         "A | Barreiras": {
           "investido": 13.13,
           "conversas": 12,
-          "alcance": 1053
+          "alcance": 1056
         }
       },
       "vendas": null,
@@ -398,17 +398,53 @@
     },
     {
       "data": "2026-12-18",
-      "investido": 0.82,
-      "conversas": 1,
-      "alcance": 80,
-      "impressoes": 98,
-      "cliques": 0,
-      "engajamentos": 19,
+      "investido": 10.45,
+      "conversas": 6,
+      "alcance": 870,
+      "impressoes": 1091,
+      "cliques": 8,
+      "engajamentos": 188,
       "campanhas": {
         "A | Barreiras": {
-          "investido": 0.82,
-          "conversas": 1,
-          "alcance": 80
+          "investido": 10.45,
+          "conversas": 6,
+          "alcance": 870
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-19",
+      "investido": 9.58,
+      "conversas": 5,
+      "alcance": 798,
+      "impressoes": 983,
+      "cliques": 6,
+      "engajamentos": 174,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 9.58,
+          "conversas": 5,
+          "alcance": 798
+        }
+      },
+      "vendas": null,
+      "valor_vendido": null
+    },
+    {
+      "data": "2026-12-20",
+      "investido": 0.33,
+      "conversas": 0,
+      "alcance": 27,
+      "impressoes": 32,
+      "cliques": 0,
+      "engajamentos": 10,
+      "campanhas": {
+        "A | Barreiras": {
+          "investido": 0.33,
+          "conversas": 0,
+          "alcance": 27
         }
       },
       "vendas": null,
@@ -419,11 +455,11 @@
     {
       "id": "120252127047560749",
       "nome": "[REI] Barreiras — Conversas WhatsApp",
-      "investido": 330.85,
-      "conversas": 199,
-      "alcance": 9460,
-      "impressoes": 29182,
-      "cliques": 300,
+      "investido": 350.39,
+      "conversas": 209,
+      "alcance": 9903,
+      "impressoes": 31192,
+      "cliques": 314,
       "status": "ACTIVE"
     }
   ],
@@ -432,57 +468,57 @@
       "id": "120252127050750749",
       "nome": "[REI] Vídeo Crediário 18x — legendado",
       "grupo": "A",
-      "investido": 330.85,
-      "conversas": 199,
-      "alcance": 9460,
-      "impressoes": 29182,
-      "cliques": 300,
+      "investido": 350.39,
+      "conversas": 209,
+      "alcance": 9903,
+      "impressoes": 31192,
+      "cliques": 314,
       "status": "ACTIVE"
     }
   ],
-  "leitura": "<strong>A campanha está indo bem e rodando sem problemas,</strong> Desde 26/11 já investimos R$ 330,85 e geramos 199 conversas no WhatsApp, a um custo médio de R$ 1,66 por conversa, Ontem foram R$ 13,13 investidos e 12 conversas, custo de R$ 1,09 — um dos melhores custos por conversa da campanha até aqui. Próximo passo: manter o ritmo atual, já que o grupo A | Barreiras segue entregando resultado consistente.",
+  "leitura": "<strong>A campanha segue ativa e trazendo gente para o WhatsApp.</strong> Desde 26/11 já foram investidos R$ 350,39 e geradas 209 conversas no WhatsApp, um custo médio de R$ 1,68 por conversa. Ontem o investimento foi de R$ 9,58 com 5 conversas, a R$ 1,92 cada. Próximo passo: manter o ritmo atual, que está estável e saudável.",
   "alcance_unico": {
-    "ate": "2026-12-18",
+    "ate": "2026-12-20",
     "7": {
-      "alcance": 4035,
-      "impressoes": 7678,
+      "alcance": 4133,
+      "impressoes": 7934,
       "grupos": {
-        "A | Barreiras": 4035
+        "A | Barreiras": 4133
       }
     },
     "14": {
-      "alcance": 7139,
-      "impressoes": 17435,
+      "alcance": 6888,
+      "impressoes": 16875,
       "grupos": {
-        "A | Barreiras": 7139
+        "A | Barreiras": 6888
       }
     },
     "30": {
-      "alcance": 9460,
-      "impressoes": 29186,
+      "alcance": 9903,
+      "impressoes": 31192,
       "grupos": {
-        "A | Barreiras": 9460
+        "A | Barreiras": 9903
       }
     },
     "mes": {
-      "alcance": 8583,
-      "impressoes": 23899,
+      "alcance": 9027,
+      "impressoes": 25905,
       "grupos": {
-        "A | Barreiras": 8583
+        "A | Barreiras": 9027
       }
     },
     "tudo": {
-      "alcance": 9460,
-      "impressoes": 29186,
+      "alcance": 9903,
+      "impressoes": 31192,
       "grupos": {
-        "A | Barreiras": 9460
+        "A | Barreiras": 9903
       }
     }
   },
   "campanha": {
     "status": "ACTIVE"
   },
-  "atualizado_em": "2026-12-18T07:08:00-03:00",
+  "atualizado_em": "2026-12-20T07:10:08-03:00",
   "atualizacoes": [
     "2026-11-26T11:40:00-03:00",
     "2026-11-27T07:15:00-03:00",
@@ -506,6 +542,7 @@
     "2026-12-15T07:09:54-03:00",
     "2026-12-16T07:10:30-03:00",
     "2026-12-17T07:08:34-03:00",
-    "2026-12-18T07:08:00-03:00"
+    "2026-12-18T07:08:00-03:00",
+    "2026-12-20T07:10:08-03:00"
   ]
 }
