@@ -7,7 +7,7 @@ Uso: python3 enviar_parcial.py [AAAA-MM-DD] [--somente-copia]
  - --somente-copia: manda só para os números de "copia" (teste), não para o grupo.
 Precisa de EVOLUTION_APIKEY no ambiente. Registra os envios em parciais/.enviadas para nunca repetir o mesmo dia.
 """
-import json, os, sys, datetime, urllib.request, urllib.parse
+import json, os, sys, time, datetime, urllib.request, urllib.parse
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(BASE, "parcial.json"), encoding="utf-8"))
@@ -36,15 +36,18 @@ if link:
     mensagens.append((CFG.get("mensagem_link") or "{link}").replace("{link}", link))
 
 
-def enviar(numero, msg):
-    req = urllib.request.Request(url, method="POST", data=json.dumps({"number": numero, "text": msg}).encode(),
-                                 headers={"apikey": KEY, "Content-Type": "application/json"})
-    try:
-        urllib.request.urlopen(req, timeout=60); return True
-    except urllib.error.HTTPError as e:
-        print("ERRO", e.code, "para", numero, ":", e.read().decode()[:300])
-    except Exception as e:
-        print("ERRO para", numero, ":", e)
+def enviar(numero, msg, tentativas=3, espera=20):
+    for t in range(1, tentativas + 1):
+        req = urllib.request.Request(url, method="POST", data=json.dumps({"number": numero, "text": msg}).encode(),
+                                     headers={"apikey": KEY, "Content-Type": "application/json"})
+        try:
+            urllib.request.urlopen(req, timeout=60); return True
+        except urllib.error.HTTPError as e:
+            print(f"ERRO {e.code} para {numero} (tentativa {t}/{tentativas}):", e.read().decode()[:300])
+        except Exception as e:
+            print(f"ERRO para {numero} (tentativa {t}/{tentativas}):", e)
+        if t < tentativas:
+            time.sleep(espera)
     return False
 
 
